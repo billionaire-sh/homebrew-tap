@@ -4,11 +4,11 @@
 # This is a TEMPLATE. The five `__…__` tokens below are substituted by
 # `apps/billionaire/cli/scripts/release.sh` on every release:
 #
-#   1.3.2              ← `version` field of apps/billionaire/cli/package.json
-#   d620565e01ce5c0c4a3f93e699b41e26dee8b239c0d4dde5bfd0b582ee56255d     ← sha256 of billionaire-darwin-arm64.tar.gz
-#   55cfde4ee1863febfb2395d4e28c008c3b6f6847511b187b2a26ea902b881f46       ← sha256 of billionaire-darwin-x64.tar.gz
-#   b9b71d4d927b8be40fd87b8e3843f15fbe5f97bf85329d28952c1d5a767910da      ← sha256 of billionaire-linux-arm64.tar.gz
-#   dafac6580d1f8748c2f80f71a35e6785ab0a402e95cbfc5efa8cdb22601030c6        ← sha256 of billionaire-linux-x64.tar.gz
+#   1.3.3              ← `version` field of apps/billionaire/cli/package.json
+#   2f783ce2ccccbefad7fc9b0cc59aabcd9c7d9089676cc4d344d3faff74e059b9     ← sha256 of billionaire-darwin-arm64.tar.gz
+#   18267ef81fd2ebfb0f34ec479debc480b8a08c904c26b33d6899d7eee5819237       ← sha256 of billionaire-darwin-x64.tar.gz
+#   19edd8840c3afadf7b72935b0b92c22d2f65a3f55242fe35738286d30415588b      ← sha256 of billionaire-linux-arm64.tar.gz
+#   c60d21cea897ad54054efc58c89d4e20c91a3a33a9019ec18564658a94553cf2        ← sha256 of billionaire-linux-x64.tar.gz
 #
 # The substituted file is committed to `github.com/billionaire-sh/homebrew-tap`.
 # Hand-edits to this template are overwritten on every release; the
@@ -16,28 +16,28 @@
 class Billionaire < Formula
   desc "Agent-friendly command-line interface for the billionaire platform"
   homepage "https://github.com/billionaire-sh/cli"
-  version "1.3.2"
+  version "1.3.3"
   license "MIT"
 
   on_macos do
     on_arm do
       url "https://github.com/billionaire-sh/cli/releases/download/v#{version}/billionaire-darwin-arm64.tar.gz"
-      sha256 "d620565e01ce5c0c4a3f93e699b41e26dee8b239c0d4dde5bfd0b582ee56255d"
+      sha256 "2f783ce2ccccbefad7fc9b0cc59aabcd9c7d9089676cc4d344d3faff74e059b9"
     end
     on_intel do
       url "https://github.com/billionaire-sh/cli/releases/download/v#{version}/billionaire-darwin-x64.tar.gz"
-      sha256 "55cfde4ee1863febfb2395d4e28c008c3b6f6847511b187b2a26ea902b881f46"
+      sha256 "18267ef81fd2ebfb0f34ec479debc480b8a08c904c26b33d6899d7eee5819237"
     end
   end
 
   on_linux do
     on_arm do
       url "https://github.com/billionaire-sh/cli/releases/download/v#{version}/billionaire-linux-arm64.tar.gz"
-      sha256 "b9b71d4d927b8be40fd87b8e3843f15fbe5f97bf85329d28952c1d5a767910da"
+      sha256 "19edd8840c3afadf7b72935b0b92c22d2f65a3f55242fe35738286d30415588b"
     end
     on_intel do
       url "https://github.com/billionaire-sh/cli/releases/download/v#{version}/billionaire-linux-x64.tar.gz"
-      sha256 "dafac6580d1f8748c2f80f71a35e6785ab0a402e95cbfc5efa8cdb22601030c6"
+      sha256 "c60d21cea897ad54054efc58c89d4e20c91a3a33a9019ec18564658a94553cf2"
     end
   end
 
